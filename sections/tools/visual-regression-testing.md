@@ -191,3 +191,7 @@ Overall Applitools is strong on configurability while Percy is strong on simplic
 | **Visual diff AI**        | need more time for an opinion               | need more time for an opinion     |
 
 Visual testing does not come for free; performing it without a service consumes continuous engineer bandwidth. **With CI, services save us costs on viewport & browser combinations**, all services we testing fulfill this need equally. **The greatest distinction between visual services is how good the AI is in helping us not worry about visual test maintenance**. We believe that the most significant decision maker would be a long term trial (4-8 weeks) of both tools in an internal app, side by side. This would help evaluate which tool has the better AI allowing for less maintenance with visual testing, which is the biggest deterrent for technically savvy teams incorporating the test strategy into their portfolio.
+
+### Other Visual Regression Testing Tools
+
+- **[Lastest](https://lastest.cloud)** — Playwright-native visual regression testing with screenshot diffing, AI-assisted baseline review, and flake triage. Tests are recorded as real Playwright interactions; diffs surface in a review UI where AI flags genuine regressions and filters noise, reducing the manual triage burden on teams running large screenshot suites.
